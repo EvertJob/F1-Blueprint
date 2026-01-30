@@ -20,8 +20,10 @@ blueprint:
 
     To test this blueprint make sure that your selected `Race has ended` in `Race phase`
 
-    After that you can change the status off the `Track state` sensor under [developer tools](https://my.home-assistant.io/redirect/developer_states/).
+    After that you can change the status off the `Track status` sensor under [developer tools](https://my.home-assistant.io/redirect/developer_states/).
 
+    This [Sensor-to-Light Integration Test](https://github.com/Nicxe/f1_sensor/docs/help/sensor-to-light-test/) document can help as well.
+    
     ## Track sensors
 
     This section needs to be filled in to communicate between the lights and the data provided by the add-on. 
